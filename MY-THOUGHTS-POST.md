@@ -4,6 +4,7 @@
 
 **Owner / voice:** Enuawere Collins (C-NERO)  
 **Repository:** `cnerothecreator/hof`  
+**Course to reference in related posts:** [Understand AI. Then create with it](https://mslpro.tech/cneroverse) — the free CNEROVERSE course created and taught by Enuawere Collins, powered by MSL Pro.  
 **Publishing rule:** Drafts are not considered published until the owner confirms that they have been posted. Keep the original thought, refined argument, platform copy, publication status, and later learning together.  
 **Current status:** Three post concepts drafted for LinkedIn and X; none is marked as published.
 
@@ -54,13 +55,17 @@ The quality of the collaboration depends partly on the quality of the context an
 
 **Don't just repeat your prompt. Reconstruct your intention, communicate it clearly, and verify the result.**
 
+This is part of what I teach in my free course, **Understand AI. Then create with it**, created and taught under CNEROVERSE and powered by MSL Pro: https://mslpro.tech/cneroverse
+
 ### X draft
 
 When an AI agent gets it wrong, don't let frustration become your next prompt.
 
 Reconstruct your intention. Give it the missing context. State the outcome and constraints. Then verify the answer.
 
-A confident response isn't proof. Clear communication and fact-checking are part of working with AI.
+A confident response isn't proof. Clear communication and fact-checking matter.
+
+My free course: https://mslpro.tech/cneroverse
 
 ### Accuracy and framing notes
 
@@ -111,13 +116,17 @@ You are not just helping the model. You are helping yourself become a clearer th
 
 **Empathy, applied to AI, can become a practical skill: understand what is missing, supply the context, and create a better path forward.**
 
+This connects to the approach I teach in my free course, **Understand AI. Then create with it**, under CNEROVERSE and powered by MSL Pro: https://mslpro.tech/cneroverse
+
 ### X draft
 
 Empathy may be an underrated advantage in working with AI.
 
 Be patient. Notice what context is missing. Explain differently. Give useful reminders.
 
-AI doesn't have human memory or dementia — but context can be limited. Finding creative ways to guide it often clarifies your own thinking, too.
+AI doesn't have human memory or dementia — but context can be limited. Guiding it creatively can clarify your own thinking, too.
+
+My free course: https://mslpro.tech/cneroverse
 
 ### Accuracy and framing notes
 
@@ -180,6 +189,8 @@ The goal is not to teach everyone the mathematics behind every model. It is to g
 
 **Don't just learn how to use AI. Understand what you're using, why it works, where it fails, and how to make it work with you.**
 
+This is the foundation of my free course, **Understand AI. Then create with it**, created and taught under CNEROVERSE and powered by MSL Pro: https://mslpro.tech/cneroverse
+
 ### X draft
 
 Don't teach people to create with AI before helping them understand it.
@@ -188,7 +199,9 @@ A better learning path is:
 
 Understand → Communicate → Apply → Create.
 
-Learn the basics of tokens, attention, context and next-token generation. Not to become an ML engineer, but to communicate better, judge outputs and know when to verify.
+Learn tokens, attention, context and generation — not to become an ML engineer, but to use AI more thoughtfully.
+
+My free course: https://mslpro.tech/cneroverse
 
 ### Accuracy and framing notes
 
@@ -221,6 +234,7 @@ Learn the basics of tokens, attention, context and next-token generation. Not to
 ### Update log
 
 - **27 Dec 2026:** Created the catalogue. Captured the original thoughts and drafted LinkedIn and X versions for Posts 001 and 002. Added accuracy notes to distinguish hallucination from deliberate lying, model context from persistent memory, and the empathy analogy from literal human dementia.\n- **27 Dec 2026:** Added Post 003, based on the earlier AI-literacy discussion: Understand → Communicate → Apply → Create. Drafted LinkedIn and X versions and added technical framing notes for tokens, attention, context windows and next-token generation. All three posts remain drafts; none has been published or scheduled.
+- **27 Dec 2026:** Verified the public C-NERO profile at https://mslpro.tech/c-nero and the course page at https://mslpro.tech/cneroverse. Added the course link and attribution to all six LinkedIn/X drafts so each post connects its argument to the free course. No posts have been published or scheduled.
 
 ### Ongoing recordkeeping rules
 
