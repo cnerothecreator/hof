@@ -233,6 +233,7 @@ My free course: https://mslpro.tech/cneroverse
 
 ### Update log
 
+- **27 Dec 2026:** Added Post 004 — The better test is the one that answers the real question. Preserved the raw problem-solving sequence, the user's challenge to the two-rehearsal proposal, the deployment-first alternative, platform drafts, and accuracy limits. The post remains a draft and has not been published or scheduled.
 - **27 Dec 2026:** Created the catalogue. Captured the original thoughts and drafted LinkedIn and X versions for Posts 001 and 002. Added accuracy notes to distinguish hallucination from deliberate lying, model context from persistent memory, and the empathy analogy from literal human dementia.\n- **27 Dec 2026:** Added Post 003, based on the earlier AI-literacy discussion: Understand → Communicate → Apply → Create. Drafted LinkedIn and X versions and added technical framing notes for tokens, attention, context windows and next-token generation. All three posts remain drafts; none has been published or scheduled.
 - **27 Dec 2026:** Verified the public C-NERO profile at https://mslpro.tech/c-nero and the course page at https://mslpro.tech/cneroverse. Added the course link and attribution to all six LinkedIn/X drafts so each post connects its argument to the free course. No posts have been published or scheduled.
 
@@ -244,3 +245,94 @@ My free course: https://mslpro.tech/cneroverse
 - After publication, add the exact date, platform URL and any performance figures the owner supplies or authorises us to retrieve.
 - Record audience questions, useful criticism, corrections and follow-up ideas as learning. Do not treat likes or impressions alone as proof that an idea is correct.
 - Cross-link related posts when a new thought develops an earlier argument.
+
+
+---
+
+## Post 004 — The better test is the one that answers the real question
+
+**Theme:** Practical judgement, AI collaboration, risk-based validation, deployment decisions and time-conscious problem-solving.  
+**Status:** Draft — LinkedIn and X. Not published.  
+**Core idea:** A proposed test is not automatically the best next step just because it is thorough. First identify the decision that needs to be made, then choose the smallest safe check that answers that decision. Challenge assumptions, compare the cost of evidence with its value, and preserve the safeguards that actually matter.
+
+### Raw thought and problem-solving sequence (preserved)
+
+During a real software delivery discussion, an AI collaborator proposed two separate database migration rehearsals before merging and deployment. The proposed work was intended to expose a migration-chain dependency problem, but it would take additional preparation and execution time.
+
+I did not simply accept the recommendation. I asked what both rehearsals would cost, how long they would take, and what would happen if we skipped them and proceeded with deployment. I then challenged the assumption that we had to run both rehearsals to make progress: if deployment failed, could we inspect the actual failure, correct the underlying issue through the proper workflow, and deploy again?
+
+We brainstormed the alternatives. The better immediate path was to separate the real release decision from the broader evidence exercise:
+- keep normal integration checks as merge requirements;
+- before production migration, inspect the actual target database's migration history and verify the specific prerequisite objects that the candidate migrations require;
+- establish a verified backup and recovery path;
+- if deployment fails, stop, preserve the error and migration state, inspect whether any earlier statements committed, and diagnose the actual target environment;
+- make a reviewed corrective change through the responsible migration workflow, then verify before redeploying.
+
+This avoided treating two synthetic rehearsal runs as an automatic gate when a narrower, direct check of the real deployment target could answer the immediate question more efficiently.
+
+### What changed in the reasoning
+
+The first proposal optimised for broad rehearsal evidence. My questions shifted the discussion to decision relevance: what do we actually need to know before merging, and what do we need to know before touching production?
+
+The resulting approach does **not** claim to produce all the same evidence as two rehearsals. It does not prove clean-install replay, full migration-chain compatibility, or catalog equivalence. It aims to answer the immediate deployment question with a smaller preflight check and a controlled failure-response process.
+
+The lesson is not “skip testing” or “production is a test environment.” It is to avoid spending time on evidence that does not change the next decision, while keeping the checks and recovery controls that protect the system.
+
+### Refined LinkedIn draft
+
+A thorough test is not automatically the right next step.
+
+Recently, while working through a software deployment risk with an AI collaborator, I was advised to run two separate database migration rehearsals before merging.
+
+The proposal was reasonable. It would provide additional evidence. But before accepting it, I asked three questions:
+
+**What will it cost? How long will it take? And what decision will the results actually help us make?**
+
+Then I challenged the assumption behind the plan.
+
+Could we inspect the actual deployment database first? Could we verify whether the specific prerequisites were already present? And if deployment still failed, could we stop, inspect the real error and migration state, correct the cause through the proper workflow, and redeploy safely?
+
+That changed the plan.
+
+Instead of treating two synthetic rehearsals as an automatic gate, we separated the work into two decisions:
+
+- Before merging: satisfy the normal integration and review requirements.
+- Before production migration: verify the actual target database, its migration history, the required objects, and the recovery plan.
+
+If a deployment fails, we do not blindly retry or improvise changes in production. We preserve the evidence, establish what committed, diagnose the cause, make a reviewed correction, and verify the result before trying again.
+
+There is an important distinction: this approach does not replace every kind of migration testing. A clean-room rehearsal can still be valuable when we need evidence about fresh installations or full-chain compatibility. But it should be selected because that evidence is needed — not because more testing is always better.
+
+The most useful part of working with AI was not accepting its first proposal. It was questioning the assumptions, explaining the real objective, comparing alternatives, and reasoning together towards a better plan.
+
+**Don't just ask whether a test is thorough. Ask whether it answers the decision in front of you — and what is the smallest safe way to get that answer?**
+
+### X draft
+
+A thorough test isn't automatically the right next step.
+
+Question the cost. Question the assumption. Identify the decision you actually need to make.
+
+Then choose the smallest safe check that answers it — without dropping the safeguards that matter.
+
+AI collaboration works best when you challenge the first proposal, not just accept it.
+
+### Accuracy and framing notes
+
+- Do not claim the alternative produces the same evidence as both rehearsals. It is a more targeted path for the immediate deployment decision, not a substitute for clean-room replay or catalog-equivalence evidence.
+- Do not describe production deployment as a harmless test. A failed migration can leave partial changes depending on transaction boundaries and the migration runner.
+- A deployment failure is actionable only with a verified backup/recovery plan, preserved logs, migration-history inspection, and a deliberate assessment of what committed.
+- Never recommend blindly rerunning a failed migration or manually patching production without review and ownership.
+- The preflight must inspect the actual target database and verify both migration history and the specific prerequisite objects; checking only that a table name exists may be insufficient.
+- The original planning estimate in this discussion was approximately 60–110 minutes for the two rehearsals, with possible additional time for setup/troubleshooting. The user's “more than two hours” is an estimate of the time they believe the alternative saves, not a measured result. Do not present time savings as measured.
+- Preserve the human contribution accurately: the owner challenged the initial plan, reframed the decision, and proposed the deployment-diagnostic alternative; the AI collaborator helped examine the risks and turn it into a bounded workflow.
+
+**Learning note:** This is an example of collaborative problem-solving rather than passive AI instruction-following. The user did not reject validation; they challenged whether the proposed validation was the most decision-relevant use of time. Better reasoning came from comparing the actual objective, cost, evidence quality, and recovery controls.
+
+**Platform tracking**
+
+| Platform | Status | Published date | URL / notes |
+|---|---|---|---|
+| LinkedIn | Draft | — | Awaiting owner approval and publication |
+| X | Draft | — | Awaiting owner approval and publication |
+
