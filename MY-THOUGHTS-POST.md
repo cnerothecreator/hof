@@ -233,7 +233,7 @@ My free course: https://mslpro.tech/cneroverse
 
 ### Update log
 
-- **27 Dec 2026:** Added Post 004 — The better test is the one that answers the real question. Preserved the raw problem-solving sequence, the user's challenge to the two-rehearsal proposal, the deployment-first alternative, platform drafts, and accuracy limits. The post remains a draft and has not been published or scheduled.
+- **27 Dec 2026:** Added Post 004 — The better test is the one that answers the real question. Preserved the raw problem-solving sequence, the user's challenge to the two-rehearsal proposal, the deployment-first alternative, platform drafts, and accuracy limits. A live read-only preflight later confirmed the B-1 prerequisites but exposed production/candidate migration-history version drift; added this follow-up so the post does not imply deployment is cleared. The post remains a draft and has not been published or scheduled.
 - **27 Dec 2026:** Created the catalogue. Captured the original thoughts and drafted LinkedIn and X versions for Posts 001 and 002. Added accuracy notes to distinguish hallucination from deliberate lying, model context from persistent memory, and the empathy analogy from literal human dementia.\n- **27 Dec 2026:** Added Post 003, based on the earlier AI-literacy discussion: Understand → Communicate → Apply → Create. Drafted LinkedIn and X versions and added technical framing notes for tokens, attention, context windows and next-token generation. All three posts remain drafts; none has been published or scheduled.
 - **27 Dec 2026:** Verified the public C-NERO profile at https://mslpro.tech/c-nero and the course page at https://mslpro.tech/cneroverse. Added the course link and attribution to all six LinkedIn/X drafts so each post connects its argument to the free course. No posts have been published or scheduled.
 
@@ -326,6 +326,12 @@ AI collaboration works best when you challenge the first proposal, not just acce
 - The preflight must inspect the actual target database and verify both migration history and the specific prerequisite objects; checking only that a table name exists may be insufficient.
 - The original planning estimate in this discussion was approximately 60–110 minutes for the two rehearsals, with possible additional time for setup/troubleshooting. The user's “more than two hours” is an estimate of the time they believe the alternative saves, not a measured result. Do not present time savings as measured.
 - Preserve the human contribution accurately: the owner challenged the initial plan, reframed the decision, and proposed the deployment-diagnostic alternative; the AI collaborator helped examine the risks and turn it into a bounded workflow.
+
+### Live validation follow-up
+
+The narrower preflight did what it was meant to do: it confirmed that the original B-1 prerequisites existed in the actual production database and that their access boundaries matched the intended server-only pattern. But it also exposed a separate, more consequential issue: the production migration ledger and the candidate branch's migration timestamps were not aligned.
+
+That changed the immediate decision again. We did not proceed to production. The direct check removed one concern but uncovered a migration-history reconciliation blocker. The lesson is to let evidence change the plan — not to use a time-saving idea as an excuse to lower the safety bar.
 
 **Learning note:** This is an example of collaborative problem-solving rather than passive AI instruction-following. The user did not reject validation; they challenged whether the proposed validation was the most decision-relevant use of time. Better reasoning came from comparing the actual objective, cost, evidence quality, and recovery controls.
 
