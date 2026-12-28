@@ -26,7 +26,7 @@ The song is not a checklist of literal illustrations. It is the emotional and in
 - Fifteen seconds is a delivery unit, not an automatic scene boundary.
 - Common Sense is a recurring chicken character. In projects that specify him as the only chicken, all other characters remain human.
 - Keep project-specific visual rules separate. Do not transfer rules from one series into another without approval.
-- Prompt limits are project-specific. For the current CNEROverse video skill, the hard ceiling is 2,200 characters including spaces unless the user explicitly sets another limit.
+- Prompt limits are project-specific. For general CNEROverse prompts, the hard ceiling is 2,200 characters including spaces. Common Sense music-video prompts use the stricter established limit: under 2,000 characters including spaces, unless the user explicitly changes it.
 
 ## Directory
 
