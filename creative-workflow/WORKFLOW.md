@@ -83,7 +83,7 @@ Use the target model's actual input capabilities. Compile concise executable ins
 - exact dialogue/lyrics and sound;
 - ending state and exclusions.
 
-For the CNEROverse cross-LLM skill, the hard ceiling is 2,200 characters including spaces unless the user specifies otherwise. Count the final copy-ready prompt; do not estimate. Compress repetition before removing story-critical action, acting, camera, music or continuity. Split the beat if essential information cannot fit.
+For general CNEROverse prompts, the hard ceiling is 2,200 characters including spaces. For Common Sense music-video prompts, apply the stricter project rule: under 2,000 characters including spaces unless the user explicitly changes it. Count the final copy-ready prompt; do not estimate. Compress repetition before removing story-critical action, acting, camera, music or continuity. Split the beat if essential information cannot fit.
 
 ## Phase 10 — Independent quality gates
 **Owner:** CONTROL; review by ANCHOR and THE CREATIVE.
