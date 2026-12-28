@@ -80,7 +80,7 @@ At each generation boundary record exact last frame/end state, cast positions, o
 ## Prompt compilation
 Order: reference/identity locks → setting and story intent → cast/blocking → chronological action and performance → camera/edit rhythm → exact dialogue/music → final state/exclusions.
 
-For the CNEROverse cross-LLM workflow, maximum prompt length is 2,200 characters including spaces unless the user explicitly changes it. Aim below 2,100. Count the complete prompt. Remove repetition first; never remove essential causality, performance, camera, sound or continuity to satisfy the limit. Split the beat if necessary.
+For general CNEROverse prompts, maximum length is 2,200 characters including spaces. For Common Sense music-video prompts, use the stricter established ceiling: under 2,000 characters including spaces unless the user explicitly changes it. Aim below 1,900 for those prompts and below 2,100 for general prompts. Count the complete prompt. Remove repetition first; never remove essential causality, performance, camera, sound or continuity to satisfy the limit. Split the beat if necessary.
 
 ## Quality gate
 Reject a prompt if the story beat is unclear, the lyric is altered, the POV is ambiguous, the action lacks cause and consequence, the camera has no motive or endpoint, the performance is generic, the geography is unreadable, continuity is missing, the model cannot execute the instructions, or the prompt exceeds its limit.
