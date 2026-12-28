@@ -19,6 +19,7 @@ The comedy should emerge from mistaken assumptions, dramatic irony, escalating o
 - **POV:** The first set of generations should play out the story through Common Sense's observing perspective. He watches the human drama and becomes the audience's route into the situation. Use observer reaction shots, over-the-shoulder views and subjective POV inserts as motivated; do not assume every frame must be first-person.
 - **Performance:** Humans act the story; the song is sung as the story unfolds. Common Sense communicates through visual observation and reaction unless the user later specifies otherwise.
 - **Tone:** High-cinematic, premium live-action drama with comedy built through timing, visual information, performance and reversal. Avoid generic slapstick or cartoon rendering unless explicitly requested.
+- **Prompt limit:** Because Common Sense is the central character in this music-video project, each copy-ready generation prompt must remain under 2,000 characters including spaces, unless the user explicitly changes the limit.
 
 ## Story spine
 
