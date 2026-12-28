@@ -18,6 +18,7 @@
 - Physical comedy must have clear mechanics and consequences.
 - Preserve exact approved lyrics, dialogue and Nigerian Pidgin cadence.
 - Fifteen seconds is a generation unit, not an automatic scene boundary.
+- Prompt limits: general CNEROverse prompts max 2,200 characters including spaces; Common Sense music-video prompts remain under 2,000 characters including spaces unless explicitly changed.
 - Connected generations inherit the actual preceding end state.
 - Prompt compression must not degrade production quality. Remove repetition before removing story-critical detail.
 - Separate approved canon, proposal, open question and verified result.
