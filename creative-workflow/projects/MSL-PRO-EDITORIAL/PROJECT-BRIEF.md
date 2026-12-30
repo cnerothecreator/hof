@@ -168,10 +168,10 @@ The user selected the supplied 7-slide cover reference as the only visual explor
 - restrained rust-red emphasis for one key word or contrast;
 - oversized bold uppercase editorial headline with deliberate line breaks;
 - very large fine-line outlined numeral/graphic cropped by the frame;
-- small masthead, series label, thin rule and restrained footer/progress marker;
+- the supplied official MSL Pro logo as the sole brand mark; no carousel title, category/series label, redundant slide-title label, duplicate text masthead or small footer/progress counter;
 - premium, minimal, high-contrast editorial-publication character.
 
-This is a user-selected visual reference. Exact font, palette tokens, grid and reusable components remain unverified and must be inspected/defined before formalising the MSL Pro design system. Do not assume every future post must use this exact cover treatment.
+This is a user-selected visual reference. The supplied MSL Pro logo is the only brand identifier; the oversized outlined numeral is retained, while carousel/series labels, redundant slide-title labels and footer counters are omitted. Exact font, palette tokens, grid and reusable components remain unverified and must be inspected/defined before formalising the MSL Pro design system. Do not assume every future post must use this exact cover treatment.
 
 
 ## 14. First carousel production record — 2026-12-30
@@ -181,9 +181,19 @@ This is a user-selected visual reference. Exact font, palette tokens, grid and r
 - Slide 7 uses the user's preferred question A: “If your brand could speak for itself, what would it say about you?” followed by a three-word comment invitation. Working participation line: “Three words are enough. Describe your brand in the comments. Let's identify what your brand communicates.”
 - The approved copy and 21 visual exploration prompts (three directions per slide) are recorded in `creative-workflow/projects/MSL-PRO-EDITORIAL/CAROUSEL-01-DESIGN-PROMPTS.md`.
 - The reusable cross-brand method is recorded in `creative-workflow/skills/EDITORIAL-CAROUSEL-DESIGN-PROMPTING.md`.
-- Research principles adopted: one idea per slide, repeated grid/title/footer zones, mobile-first readability, strong opening, final reader action, narrative progression, photographic direction and cultural sensitivity.
+- Research principles adopted: one idea per slide, consistent grid and approved brand-mark/number placement, mobile-first readability, strong opening, final reader action, narrative progression, photographic direction and cultural sensitivity. Do not assume a title/footer/progress system unless explicitly approved.
 - Research limitations: public repositories may include unsupported engagement percentages, generic trend claims and example brand palettes. These are not treated as evidence or MSL Pro design tokens.
-- Visual system for this campaign follows the user's selected cover reference: near-black subtle texture, warm cream type, restrained rust-red emphasis, oversized uppercase display typography, cropped outlined numeral, minimal masthead and footer.
+- Visual system for this campaign follows the user's selected cover reference: near-black subtle texture, warm cream type, restrained rust-red emphasis, oversized uppercase display typography, cropped outlined numeral and the supplied official MSL Pro logo as the sole brand mark. No carousel title, category/series label, redundant slide-title label, duplicate text masthead or small footer counter.
 - Known MSL Pro palette remains obsidian black, gold and white. Cream/rust are recorded as selected reference-derived campaign treatments, not permanent verified brand tokens.
 - Exact HEX/RGB, font family, logo asset/clear-space rules and Figma styles remain **unverified**. ATLAS must inspect official MSL Pro assets before formalising reusable tokens.
 - Status: topic and narrative selected; prompt exploration drafted; per-slide design choices, final typesetting, QA and publication remain pending.
+
+
+## 15. Strategist reference study — provisional learning record
+
+- An earlier conversation recorded a review of 31 images in a folder named “Content Strategy”. The earlier high-level observations were: one dominant idea per post; controlled single-colour visual environments; typography-led messaging; deliberate composition and negative space; credible human subjects where relevant; editorial consistency with visual variation; and concise, memorable statements.
+- These are preserved as provisional observations from the earlier review summary, not as verified characteristics of every image. The original 31-image set is not currently accessible in the active working context for a fresh image-by-image audit.
+- The user wants the strategist's underlying method understood—not merely the surface style copied. The required analysis separates content strategy (audience tension, central idea, hook, message development, audience consequence/CTA and sequence logic) from visual grammar (colour environment, typography, composition, imagery, visual metaphor and consistency). Repeated patterns must be distinguished from one-off treatments and supported by image-level evidence.
+- A separate study and audit protocol is stored in `creative-workflow/projects/MSL-PRO-EDITORIAL/STRATEGIST-REFERENCE-STUDY.md`.
+- The user previously selected four MSL Pro exploration directions: two-panel Nigerian creator portraits; golden sun/horizon humility metaphor; luxury African business-journal portrait; and architectural perspective/humility. Architectural perspective was the favourite. This is a user preference, not evidence that the strategist used that exact treatment.
+- Status: high-level prior observations recorded; full strategist identity, image register, pattern frequency and complete method reconstruction remain pending reinspection of the original image set.
