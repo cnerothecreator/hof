@@ -20,7 +20,9 @@
 - Load the saved profile for the named brand. Ask only for missing details that materially affect the requested deliverable.
 - For a new brand, gather its identity, purpose, audience, positioning, voice, content pillars, visual system, constraints and approval rules progressively; create an isolated `brands/<BRAND-SLUG>/BRAND-PROFILE.md`.
 - Never transfer one brand's identity to another.
-- MSL Pro is the first established brand; its current source of truth is `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md`. Do not ask the user to repeat information already recorded there.
+- MSL Pro is an established brand; its current source of truth is `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md`.
+- MREN Africa has an isolated profile at `brands/mren-africa/BRAND-PROFILE.md` and customer-first marketing brief at `projects/MREN-AFRICA-MARKETING/PROJECT-BRIEF.md`.
+- Use `skills/CUSTOMER-FIRST-MARKETING-COMMUNICATION.md` for customer-first brand messaging and marketing work. Do not change MREN's codebase, product architecture, features or technical roadmap through this workflow.
 
 ## Core creative principles
 
@@ -49,6 +51,10 @@
 - `skills/CINEMATIC-MUSIC-STORYTELLING.md` — cinematic directing and music-storytelling method.
 - `skills/EDITORIAL-DESIGN-SYSTEM.md` — reusable cross-brand editorial design method.
 - `research/GITHUB-SKILL-COMPARISON.md` — evaluated cinematic GitHub skill candidates.
+- `research/MARKETING-SKILL-BENCHMARK.md` — evaluated public marketing skill candidates, trade-offs and HOF recommendations.
+- `skills/CUSTOMER-FIRST-MARKETING-COMMUNICATION.md` — customer-first marketing and communication method.
+- `brands/mren-africa/BRAND-PROFILE.md` — MREN Africa's isolated brand identity and approved customer-first positioning.
+- `projects/MREN-AFRICA-MARKETING/PROJECT-BRIEF.md` — MREN's marketing communication project brief.
 - `research/EDITORIAL-DESIGN-RESEARCH.md` — evaluated editorial and social-design references.
 - `projects/EVERYBODY-GET-PERSON/PROJECT-BRIEF.md` — existing cinematic project.
 - `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md` — MSL Pro editorial brand direction and first design experiment.
