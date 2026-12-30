@@ -172,3 +172,18 @@ The user selected the supplied 7-slide cover reference as the only visual explor
 - premium, minimal, high-contrast editorial-publication character.
 
 This is a user-selected visual reference. Exact font, palette tokens, grid and reusable components remain unverified and must be inspected/defined before formalising the MSL Pro design system. Do not assume every future post must use this exact cover treatment.
+
+
+## 14. First carousel production record — 2026-12-30
+
+- The user approved a seven-slide narrative for the priority Branding and Identity topic **“What You Think You Say vs. What They Actually Hear.”**
+- User-selected slide options: Slide 1 A; Slide 2 B; Slide 3 B; Slide 4 B; Slide 5 C; Slide 6 B.
+- Slide 7 uses the user's preferred question A: “If your brand could speak for itself, what would it say about you?” followed by a three-word comment invitation. Working participation line: “Three words are enough. Describe your brand in the comments. Let's identify what your brand communicates.”
+- The approved copy and 21 visual exploration prompts (three directions per slide) are recorded in `creative-workflow/projects/MSL-PRO-EDITORIAL/CAROUSEL-01-DESIGN-PROMPTS.md`.
+- The reusable cross-brand method is recorded in `creative-workflow/skills/EDITORIAL-CAROUSEL-DESIGN-PROMPTING.md`.
+- Research principles adopted: one idea per slide, repeated grid/title/footer zones, mobile-first readability, strong opening, final reader action, narrative progression, photographic direction and cultural sensitivity.
+- Research limitations: public repositories may include unsupported engagement percentages, generic trend claims and example brand palettes. These are not treated as evidence or MSL Pro design tokens.
+- Visual system for this campaign follows the user's selected cover reference: near-black subtle texture, warm cream type, restrained rust-red emphasis, oversized uppercase display typography, cropped outlined numeral, minimal masthead and footer.
+- Known MSL Pro palette remains obsidian black, gold and white. Cream/rust are recorded as selected reference-derived campaign treatments, not permanent verified brand tokens.
+- Exact HEX/RGB, font family, logo asset/clear-space rules and Figma styles remain **unverified**. ATLAS must inspect official MSL Pro assets before formalising reusable tokens.
+- Status: topic and narrative selected; prompt exploration drafted; per-slide design choices, final typesetting, QA and publication remain pending.
