@@ -137,3 +137,12 @@ Select the strongest one or two directions for refinement. Do not finalise typog
 - This stage selects topics only. It does not draft slides, approve final copy, or authorise carousel design or publication.
 - The five recommended topics must be compared for overlap and editorial balance, then approved before carousel architecture and slide writing.
 - This is the next stage after the visual exploration; it does not imply that the earlier static-post visual direction has been selected or approved.
+
+
+## 12. Cross-brand production intake
+
+- 2026-12-30 — MSL Pro is designated as the first established brand in HOF's cross-brand editorial production workflow.
+- Its current brand information remains authoritative in this project brief; the user should not be asked to repeat recorded details.
+- For future MSL Pro content requests, THE CREATIVE loads this brief and asks only essential questions specific to the requested deliverable.
+- New brands represented by the user receive separate profiles under `creative-workflow/brands/<BRAND-SLUG>/BRAND-PROFILE.md`; MSL Pro identity must not be transferred to them.
+- Operating standard: `creative-workflow/skills/CROSS-BRAND-PRODUCTION-INTAKE.md`.
