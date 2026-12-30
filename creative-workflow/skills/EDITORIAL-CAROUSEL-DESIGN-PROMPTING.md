@@ -13,7 +13,7 @@ Translate an approved carousel narrative into a coherent visual publication syst
 ## 2. Required inputs
 
 Before writing prompts, load:
-- the brand's approved profile and official assets;
+- the brand's approved profile and official assets, including the exact logo/reference files the user will attach or supply;
 - approved topic, thesis, audience, slide copy and CTA;
 - platform and canvas dimensions;
 - selected visual references and what the user likes about them;
@@ -64,7 +64,7 @@ Each prompt must be self-contained and include:
 5. layout, hierarchy, margins and negative space;
 6. typography role descriptions only where the actual typeface is unverified;
 7. lighting/material/photographic direction where relevant;
-8. persistent carousel markers and slide number;
+8. only the persistent brand mark and pagination/numbering elements explicitly approved for the campaign; never invent extra series labels, slide-title labels or footer counters;
 9. legibility, text-integrity and production constraints.
 
 Do not use vague quality adjectives as a substitute for composition. Explain where the headline, deck, image, footer and progress marker sit and how they relate.
@@ -73,13 +73,13 @@ Do not use vague quality adjectives as a substitute for composition. Explain whe
 
 Image generation may explore or produce visual plates and layout prototypes. For publication-quality output, keep final typography, logos, small labels and precise repeated elements editable in Figma or another deterministic layout tool whenever possible. If the user explicitly wants a complete generated slide, preserve the exact copy and inspect every character; treat any text-rendering defect as a failed output, not as acceptable approximation.
 
-Do not invent a logo, font, exact brand colour or typographic token. Use role labels such as display-bold, text-regular and micro-label until verified.
+Never invent, redraw, approximate or typeset a substitute logo. When the user supplies or attaches an official logo, use that exact asset as the sole brand mark, preserve its artwork, proportions and colours, and place it consistently without adding a duplicate text masthead. Do not add a campaign/series name, slide-title label or footer counter unless explicitly requested. Retain only numbering or oversized numeral graphics the user has approved. Do not invent a font, exact brand colour or typographic token. Use role labels such as display-bold and text-regular until verified.
 
 ## 8. Carousel continuity
 
 - One master canvas and grid for all slides.
 - Consistent outer margins, title zone, footer zone and progress indicator.
-- Stable masthead and campaign/series label.
+- Stable placement of the supplied official brand logo. Campaign/series labels and slide-title labels are optional—not defaults—and must be omitted unless approved.
 - Controlled use of accent colour; accent should signal emphasis, not decorate every slide.
 - Visual variety comes from focal image, scale, crop, alignment and metaphor—not random changes to palette or type.
 - Keep text readable at phone-feed size; simplify rather than shrink copy excessively.
