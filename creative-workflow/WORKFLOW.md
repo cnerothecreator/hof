@@ -111,3 +111,10 @@ Inspect generated footage against the approved prompt. Report observable success
 **Owner:** CUTTER + OBSIDIAN + THE CREATIVE.
 
 Assemble in story and music order. Check joins, sync, continuity, reaction timing and final payoff. Record what worked, what failed, why, and the next experiment. Update shared memory only with reusable lessons; store project-specific facts in the project bible. Keep original lyrics and prior approved versions recoverable.
+
+
+## Cross-domain execution standard — HOF-AE-001
+
+Before Phase 0 and throughout every phase, all agents follow the repository-wide AGENTS.md and skills/AI-EXECUTION-AND-EVIDENCE-STANDARD.md. The creative phases below define the domain method; HOF-AE-001 defines the execution discipline.
+
+Every phase must have a named owner, bounded deliverable, approved source/canon, acceptance checks and explicit stop conditions. A prompt is not a generated result. A generated result is not approved until inspected. A draft is not published. A proposed story or design direction is not canon until the user approves it. Record failures and repairs, preserve prior approved versions, and hand off exact next actions.
