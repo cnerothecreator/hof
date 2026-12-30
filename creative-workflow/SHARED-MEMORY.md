@@ -66,3 +66,13 @@ THE CREATIVE coordinates specialists. OBSIDIAN maintains durable memory and veri
 
 ## Update protocol
 After each meaningful stage, record date, owner, decision, evidence/source, status and downstream impact. Keep shared memory cross-project; store detailed project-specific facts in the relevant project brief. Never silently replace approved decisions. Preserve prior versions and append a supersession note when a new user instruction changes earlier canon.
+
+
+## HOF-AE-001 — shared agent execution standard (adopted 2026-12-30)
+
+- HOF now has a repository-wide operating standard at root AGENTS.md and a detailed skill at creative-workflow/skills/AI-EXECUTION-AND-EVIDENCE-STANDARD.md.
+- It applies across creative, editorial, research, design, engineering and documentation agents, alongside each domain's own instructions.
+- Mandatory cycle: Orient → Select → Classify authority → Plan → Execute → Verify → Correct → Record → Handoff.
+- Performance objective: exceed the verified useful output of the approximately 20-minute-16-second MSL Pro benchmark without trading away accuracy, creative quality, safety, independent review or OWNER authority.
+- A prompt is not proof of generated media; a draft is not publication; implementation is not verification; and an agent's self-assessment is not independent review.
+- Agents must use precise status vocabulary, preserve specialist ownership and record exact source/version, evidence, limitations and next owner.
