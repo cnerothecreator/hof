@@ -108,7 +108,7 @@ Use the attached official MSL Pro logo as the sole brand mark. Preserve the supp
 
 #### 03A — Promise versus proof typography
 
-Create a 4:5 portrait slide in the established MSL Pro campaign system: near-black grain, warm ivory, restrained rust-red, consistent grid and small publication footer. Build a strong typographic contrast with “ADVERTISE QUALITY” set as a large confident declaration at the top, then a deliberate pause created by negative space, followed by the question “But can customers experience it?” in a larger, more challenging line. Preserve the exact full copy: “You advertise quality. But can customers experience it?” Use rust-red only on “experience”. Add a subtle fine-line divider and a large low-contrast outlined “03” cropped at the edge. Keep the copy as the main visual; no photos, icons, charts or extra claims. Phone-first legibility.
+Create a 4:5 portrait slide in the established MSL Pro campaign system: near-black grain, warm ivory, restrained rust-red, consistent editorial grid and safe margins. Build a strong typographic contrast with “ADVERTISE QUALITY” set as a large confident declaration at the top, then a deliberate pause created by negative space, followed by the question “But can customers experience it?” in a larger, more challenging line. Preserve the exact full copy: “You advertise quality. But can customers experience it?” Use rust-red only on “experience”. Add a subtle fine-line divider and a large low-contrast outlined “03” cropped at the edge. Keep the copy as the main visual; no photos, icons, charts or extra claims. Phone-first legibility.
 
 Use the attached official MSL Pro logo as the sole brand mark. Preserve the supplied artwork, proportions and colours exactly; do not redraw it, invent another logo, or create a duplicate text masthead. Do not render a carousel title, “BRANDING & IDENTITY” label, “SLIDE 01”/slide-title label, or small 01/07 footer counter. Keep the oversized outlined slide numeral as the only slide-number graphic.
 
@@ -147,6 +147,10 @@ Create a 4:5 portrait slide in the MSL PRO editorial carousel. Make the question
 Integrate a large fine-line outlined “07” numeral, cropped slightly by the frame and held at low contrast behind the main composition. Keep it visible as a recurring graphic without competing with the exact copy.
 
 Use the attached official MSL Pro logo as the sole brand mark. Preserve the supplied artwork, proportions and colours exactly; do not redraw it, invent another logo, or create a duplicate text masthead. Do not render a carousel title, “BRANDING & IDENTITY” label, “SLIDE 01”/slide-title label, or small 01/07 footer counter. Keep the oversized outlined slide numeral as the only slide-number graphic.
+
+## Collection 02 — Human Editorial Photography
+
+Contemporary Nigerian people and believable documentary moments carry the idea.
 
 ## Collection 02 — Human Editorial Photography
 
@@ -216,11 +220,15 @@ Use the attached official MSL Pro logo as the sole brand mark. Preserve the supp
 
 #### 07B — A person considering their own brand
 
-Create a 4:5 portrait slide in the same MSL PRO campaign. Show a thoughtful Nigerian entrepreneur, creator or professional in a natural contemporary workspace, looking slightly toward the viewer or reflecting beside a mirror/window. The expression should feel open and considered, inviting the reader to think about their own identity. Use a calm portrait crop with the subject on the right and a spacious near-black text field on the left. Render the exact question: “If your brand could speak for itself, what would it say about you?” Beneath it, set the exact participation copy: “Three words are enough. Describe your brand in the comments. Let's identify what your brand communicates.” Give “Three words are enough” a restrained rust-red emphasis. Keep all text readable and use the attached official MSL Pro logo as the sole brand mark and retain only the oversized outlined slide numeral. No extra text, logos or stock-photo pose.
+Create a 4:5 portrait slide in the same MSL PRO campaign. Show a thoughtful Nigerian entrepreneur, creator or professional in a natural contemporary workspace, looking slightly toward the viewer or reflecting beside a mirror/window. The expression should feel open and considered, inviting the reader to think about their own identity. Use a calm portrait crop with the subject on the right and a spacious near-black text field on the left. Render the exact question: “If your brand could speak for itself, what would it say about you?” Beneath it, set the exact participation copy: “Three words are enough. Describe your brand in the comments. Let's identify what your brand communicates.” Give “Three words are enough” a restrained rust-red emphasis. Keep all text readable. No extra text, logos or stock-photo pose.
 
 Integrate a large fine-line outlined “07” numeral, cropped slightly by the frame and held at low contrast behind the main composition. Keep it visible as a recurring graphic without competing with the exact copy.
 
 Use the attached official MSL Pro logo as the sole brand mark. Preserve the supplied artwork, proportions and colours exactly; do not redraw it, invent another logo, or create a duplicate text masthead. Do not render a carousel title, “BRANDING & IDENTITY” label, “SLIDE 01”/slide-title label, or small 01/07 footer counter. Keep the oversized outlined slide numeral as the only slide-number graphic.
+
+## Collection 03 — Conceptual Still-Life
+
+Physical metaphors, objects, reflections and sculptural composition carry the idea.
 
 ## Collection 03 — Conceptual Still-Life
 
@@ -266,9 +274,7 @@ Use the attached official MSL Pro logo as the sole brand mark. Preserve the supp
 
 #### 04C — The unseen repeated details
 
-Create a 4:5 portrait slide in the same MSL PRO carousel as a conceptual still-life. Show a sequence of identical small, carefully arranged objects or repeated marks leading toward one finished, well-made object, suggesting that reputation is formed through many small consistent actions. Use a precise overhead or three-quarter view, strong geometry, subtle paper/metal textures and restrained lighting. Near-black surface, warm ivory highlights, one rust-red marker. Exact copy: “Your brand is built in the moments you don't advertise.” Position the sentence in a clean text zone without covering the objects. Preserve the campaign grid, use the attached official MSL Pro logo as the sole brand mark, and retain the oversized outlined slide numeral. No numerical data, no labels, no extra copy or decorative clutter.
-
-Integrate a large fine-line outlined “04” numeral, cropped slightly by the frame and held at low contrast behind the main composition. Keep it visible as a recurring graphic without competing with the exact copy.
+Create a 4:5 portrait slide in the same MSL PRO carousel as a conceptual still-life. Show a sequence of identical small, carefully arranged objects or repeated marks leading toward one finished, well-made object, suggesting that reputation is formed through many small consistent actions. Use a precise overhead or three-quarter view, strong geometry, subtle paper/metal textures and restrained lighting. Near-black surface, warm ivory highlights, one rust-red marker. Exact copy: “Your brand is built in the moments you don't advertise.” Position the sentence in a clean text zone without covering the objects. Preserve the campaign grid and retain the oversized outlined “04” numeral. No numerical data, no labels, no extra copy or decorative clutter.
 
 Use the attached official MSL Pro logo as the sole brand mark. Preserve the supplied artwork, proportions and colours exactly; do not redraw it, invent another logo, or create a duplicate text masthead. Do not render a carousel title, “BRANDING & IDENTITY” label, “SLIDE 01”/slide-title label, or small 01/07 footer counter. Keep the oversized outlined slide numeral as the only slide-number graphic.
 ## SLIDE 05 — DIFFERENTIATION
