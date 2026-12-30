@@ -43,7 +43,7 @@ For every slide, specify:
 - relationship to the previous and next slide;
 - persistent system elements and permitted variation.
 
-Every slide must advance the story. Avoid repeating the same layout seven times, but preserve the same underlying grid, type hierarchy, palette, footer logic and image treatment.
+Every slide must advance the story. Avoid repeating the same layout seven times, but preserve the same underlying grid, type hierarchy, palette, approved logo/numeral system and image treatment.
 
 ## 5. Three-direction exploration
 
@@ -67,7 +67,7 @@ Each prompt must be self-contained and include:
 8. only the persistent brand mark and pagination/numbering elements explicitly approved for the campaign; never invent extra series labels, slide-title labels or footer counters;
 9. legibility, text-integrity and production constraints.
 
-Do not use vague quality adjectives as a substitute for composition. Explain where the headline, deck, image, footer and progress marker sit and how they relate.
+Do not use vague quality adjectives as a substitute for composition. Explain where the headline, image, supplied logo and approved numeral sit and how they relate.
 
 ## 7. Generator vs final layout
 
