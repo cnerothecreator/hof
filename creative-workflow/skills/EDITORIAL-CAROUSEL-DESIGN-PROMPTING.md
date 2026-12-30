@@ -43,7 +43,7 @@ For every slide, specify:
 - relationship to the previous and next slide;
 - persistent system elements and permitted variation.
 
-Every slide must advance the story. Avoid repeating the same layout seven times, but preserve the same underlying grid, type hierarchy, palette, approved logo/numeral system and image treatment.
+Every slide must advance the story. Avoid repeating the same layout seven times, but preserve the same underlying grid, type hierarchy, palette, approved logo/numeral system and image treatment. Analyse a reference set as a body of work before extracting rules: separate recurring patterns from one-off experiments, and record frequency/evidence rather than treating every observed feature as universal.
 
 ## 5. Three-direction exploration
 
@@ -53,6 +53,12 @@ When requested, create three distinct visual treatments per slide. The alternati
 - **C — Conceptual/still-life:** a precise physical metaphor, architectural form or object arrangement carries the idea.
 
 Do not force all three families onto every story if a slide's meaning requires a different treatment. Each direction must still belong to the same campaign system.
+
+## 5.1 Reference strategist analysis — method extraction
+
+When a user supplies a strategist's body of work, study the complete set rather than copying the first attractive poster. Inspect each image, create a contact sheet, catalogue its idea/hook/message structure/visual mechanism/CTA, and distinguish repeated patterns from exceptions. Analyse content strategy and visual grammar separately, then explain how they work together. Record evidence and frequency; do not attribute a tactic to the strategist without image-level support. Extract transferable craft, not their brand identity, wording, logo, palette or signature assets.
+
+A provisional MSL Pro study based on an earlier review of 31 images is recorded at `projects/MSL-PRO-EDITORIAL/STRATEGIST-REFERENCE-STUDY.md`. Its high-level observations are not a substitute for a fresh image-by-image audit: the original source set is not currently available in the active working context. The user-selected architectural-perspective reference remains a separate MSL Pro preference, not a proven feature of the strategist's work.
 
 ## 6. Prompt architecture
 
@@ -64,7 +70,7 @@ Each prompt must be self-contained and include:
 5. layout, hierarchy, margins and negative space;
 6. typography role descriptions only where the actual typeface is unverified;
 7. lighting/material/photographic direction where relevant;
-8. only the persistent brand mark and pagination/numbering elements explicitly approved for the campaign; never invent extra series labels, slide-title labels or footer counters;
+8. only the persistent brand mark and numbering elements explicitly approved for the campaign; never assume a carousel name, category/series label, slide-title label, masthead or footer counter;
 9. legibility, text-integrity and production constraints.
 
 Do not use vague quality adjectives as a substitute for composition. Explain where the headline, image, supplied logo and approved numeral sit and how they relate.
@@ -78,8 +84,8 @@ Never invent, redraw, approximate or typeset a substitute logo. When the user su
 ## 8. Carousel continuity
 
 - One master canvas and grid for all slides.
-- Consistent outer margins, title zone, footer zone and progress indicator.
-- Stable placement of the supplied official brand logo. Campaign/series labels and slide-title labels are optional—not defaults—and must be omitted unless approved.
+- Consistent outer margins and a clear type-safe area; do not assume a title zone, footer zone or progress indicator unless the specific campaign requires and the user approves it.
+- Stable placement of the supplied official brand logo. Campaign/series labels, slide-title labels, duplicate text mastheads, footer counters and progress markers are not defaults; omit them unless the user explicitly approves them.
 - Controlled use of accent colour; accent should signal emphasis, not decorate every slide.
 - Visual variety comes from focal image, scale, crop, alignment and metaphor—not random changes to palette or type.
 - Keep text readable at phone-feed size; simplify rather than shrink copy excessively.
