@@ -41,7 +41,7 @@ The user selected a premium editorial cover reference with:
 - restrained rust-red emphasis;
 - oversized bold uppercase headline with deliberate line breaks;
 - very large fine-line outlined numeral/graphic cropped by the frame;
-- the supplied official MSL Pro logo as the only brand identifier; the large outlined slide numeral is retained, while campaign/series labels and small slide-title labels are removed.
+- the supplied official MSL Pro logo as the only brand identifier; the large outlined slide numeral is retained, while campaign/series labels, redundant slide-title labels, duplicate text mastheads and small footer counters are removed.
 
 This is the campaign's selected visual direction. It is not yet a fully verified MSL Pro design system.
 
@@ -64,7 +64,7 @@ All 21 prompts must feel like variants from one premium editorial publication:
 - Oversized, condensed or tightly set uppercase display typography; highly legible neutral sans-serif for supporting copy. Do not name a specific font until verified.
 - Strict editorial grid, consistent outer safe margins, controlled asymmetry, purposeful negative space.
 - Use the attached official MSL Pro logo as the sole brand mark, placed discreetly and consistently. Retain the large outlined numeral (01–07) as a visual composition element where appropriate. Do not add a text masthead, category/series name, carousel/campaign title, slide-title label, or small footer counter. Do not render any words beyond the exact approved slide copy, the supplied logo and the oversized numeral.
-- Keep the supplied logo placement and core grid stable. Vary the visual mechanism, image crop, scale and composition. Do not add unrequested mastheads, series labels or footer counters.
+- Keep the supplied logo placement and core grid stable. Vary the visual mechanism, image crop, scale and composition. Do not add unrequested mastheads, series labels, redundant slide-title labels, duplicate text logos, footer counters or progress markers.
 - No gradients, neon, glossy 3D, generic startup illustrations, random icons, decorative clutter, fake logos, recreated logos, duplicate text logos, stock-template cards or unrelated accent colours.
 - Nigerian/African subjects must look contemporary and credible when used; avoid costume shorthand, staged handshakes and stereotypes.
 - Preserve exact copy. Do not add claims or statistics.
