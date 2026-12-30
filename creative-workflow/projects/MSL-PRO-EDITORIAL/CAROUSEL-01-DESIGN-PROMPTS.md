@@ -124,9 +124,7 @@ Use the attached official MSL Pro logo as the sole brand mark. Preserve the supp
 
 #### 05A — One signal among noise
 
-Create a 4:5 portrait slide in the same MSL Pro editorial system. Use a typographic/graphic composition with many faint, repeated, generic rectangular marks or abstract wordless signals distributed across the dark field, while one distinctive rust-red mark is isolated and clearly recognisable. Do not use actual brand logos or readable names. The contrast should communicate visibility versus memorability. Set the exact copy: “Being everywhere doesn't automatically make you memorable.” Make “memorable” the visual anchor in oversized warm-ivory type, with a restrained rust-red accent on one small word or mark. Keep negative space and strong hierarchy. No extra text, no gradients or icon clutter.
-
-Integrate a large fine-line outlined “05” numeral, cropped slightly by the frame and held at low contrast behind the main composition. Keep it visible as a recurring graphic without competing with the exact copy.
+Create a 4:5 portrait slide in the same MSL Pro editorial system. Use a typographic/graphic composition with many faint, repeated, generic rectangular marks or abstract wordless signals distributed across the dark field, while one distinctive rust-red mark is isolated and clearly recognisable. Do not use actual brand logos or readable names. The contrast should communicate visibility versus memorability. Set the exact copy: “Being everywhere doesn't automatically make you memorable.” Make “memorable” the visual anchor in oversized warm-ivory type, with a restrained rust-red accent on one small word or mark. Keep negative space and strong hierarchy. Retain the oversized outlined “05” as the only slide-number graphic. No extra text, no gradients or icon clutter.
 
 Use the attached official MSL Pro logo as the sole brand mark. Preserve the supplied artwork, proportions and colours exactly; do not redraw it, invent another logo, or create a duplicate text masthead. Do not render a carousel title, “BRANDING & IDENTITY” label, “SLIDE 01”/slide-title label, or small 01/07 footer counter. Keep the oversized outlined slide numeral as the only slide-number graphic.
 
@@ -301,8 +299,6 @@ Create a 4:5 portrait slide in the same MSL PRO carousel using a refined concept
 Integrate a large fine-line outlined “07” numeral, cropped slightly by the frame and held at low contrast behind the main composition. Keep it visible as a recurring graphic without competing with the exact copy.
 
 Use the attached official MSL Pro logo as the sole brand mark. Preserve the supplied artwork, proportions and colours exactly; do not redraw it, invent another logo, or create a duplicate text masthead. Do not render a carousel title, “BRANDING & IDENTITY” label, “SLIDE 01”/slide-title label, or small 01/07 footer counter. Keep the oversized outlined slide numeral as the only slide-number graphic.
-
----
 
 ## 7. Selection and production protocol
 
