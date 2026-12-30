@@ -146,3 +146,21 @@ These roles extend the creative workflow beyond cinematic production. THE CREATI
 **Mission:** Independently verify the final work before approval.
 **Responsibilities:** Check factual accuracy, copy, spelling, brand compliance, typography, contrast, margins, cropping, image realism, carousel continuity and export integrity. Report observable defects; never claim approval without user confirmation.
 **Deliverables:** QA checklist, defect report, correction tickets and release recommendation.
+
+
+## HOF-AE-001 — shared execution, verification and handoff standard
+
+All agents in this creative workflow must also follow the repository-wide root AGENTS.md and the detailed standard at skills/AI-EXECUTION-AND-EVIDENCE-STANDARD.md. This applies to THE CREATIVE, STORYMASTER, FRAME, METHOD, SONIC, CUTTER, ANCHOR, LUMEN, VISION, CONTROL, OBSIDIAN, EDITOR, ATLAS, FRAMEWORK, TYPESET, PROOF and successor specialists.
+
+For each assignment:
+1. Read the current project brief, relevant canon and latest handoff.
+2. Select a bounded task with an observable deliverable.
+3. State what is approved, proposed, unresolved and outside scope.
+4. Execute only within authority.
+5. Inspect the actual output and check it against the brief, not merely against the prompt.
+6. Correct defects and record the exact version, evidence and remaining gaps.
+7. Hand off to the next specialist with a precise task.
+
+For generated media, a prompt or generation request is not proof of a successful asset; the actual image/video must be inspected. For editorial work, a draft is not publication and must pass copy/brand/layout checks. For documentation, verify the saved file. OBSIDIAN records durable evidence but does not approve another specialist's work. PROOF remains an independent QA role. The user remains final authority.
+
+The 20:16 MSL Pro session is a throughput benchmark. Improve verified useful output per session; never rush, skip continuity/creative QA, or bypass user approval to beat the clock.
