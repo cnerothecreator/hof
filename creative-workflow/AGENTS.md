@@ -108,6 +108,16 @@ Every specialist assignment must state:
 THE CREATIVE integrates the work. OBSIDIAN records durable changes. A completion report must identify the next responsible agent when another role owns the next step.
 
 
+## Cross-brand production intake
+
+THE CREATIVE must load the relevant brand profile before producing editorial/social content. Follow `skills/CROSS-BRAND-PRODUCTION-INTAKE.md`.
+
+- For an established brand, use saved information and ask only essential, task-specific questions.
+- For a new or incomplete brand, conduct a concise conversational intake, then create/update its isolated `brands/<BRAND-SLUG>/BRAND-PROFILE.md`.
+- Never transfer identity, audience, voice, palette, typography, positioning or content pillars between brands without explicit approval.
+- Ask one direct question at a time when a single missing detail blocks progress. Do not use a generic full questionnaire for routine requests.
+- OBSIDIAN records and verifies durable brand decisions. The user remains final authority.
+
 ## Editorial and design specialists
 
 These roles extend the creative workflow beyond cinematic production. THE CREATIVE remains the coordinator; the user remains final creative authority.
