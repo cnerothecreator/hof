@@ -75,3 +75,14 @@ Select and approve the first topic in each pillar before moving to carousel arch
 ## Production boundary
 
 These prompts select topics only. They do not approve final headlines, factual claims, slide copy, captions, imagery, carousel design or publication. User approval remains required at each major stage.
+
+
+## 13. Selected priority topic — Branding and Identity
+
+The user has selected **“What You Think You Say vs. What They Actually Hear”** as the first priority topic for this pillar. This is no longer an open candidate-selection exercise. The next step is to develop its central thesis and opening hook, then seek approval before slide architecture or copywriting.
+
+The selected topic explores the gap between intended brand communication and market perception: positioning, trust, consistency, reputation, differentiation, visibility versus value, and trying to appeal to everyone. Audience: Nigerian creators, professionals, founders, SMEs and growing brands.
+
+**No-statistics-by-default:** Do not force numbers into the topic or hook. Begin with a recognisable insight, behaviour or tension. Use statistics only when genuinely useful and verifiable; never invent them.
+
+The user also selected the supplied cover image as a priority visual reference: near-black subtle texture, warm cream oversized uppercase type, restrained rust-red emphasis, cropped fine-line oversized numeral/graphic and minimal premium editorial framing. It is a reference direction, not yet a verified design system or a mandatory layout for every carousel.
