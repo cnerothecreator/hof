@@ -14,6 +14,14 @@
 6. Update [SHARED-MEMORY.md](SHARED-MEMORY.md) with reusable lessons and decisions; keep project-specific canon in its own folder.
 7. Never mark a decision approved, a file updated, a generation successful or a task complete without evidence.
 
+## Cross-brand production intake
+
+- Read `skills/CROSS-BRAND-PRODUCTION-INTAKE.md` whenever producing brand-led editorial or social content.
+- Load the saved profile for the named brand. Ask only for missing details that materially affect the requested deliverable.
+- For a new brand, gather its identity, purpose, audience, positioning, voice, content pillars, visual system, constraints and approval rules progressively; create an isolated `brands/<BRAND-SLUG>/BRAND-PROFILE.md`.
+- Never transfer one brand's identity to another.
+- MSL Pro is the first established brand; its current source of truth is `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md`. Do not ask the user to repeat information already recorded there.
+
 ## Core creative principles
 
 - User intent and latest explicit direction are authoritative.
