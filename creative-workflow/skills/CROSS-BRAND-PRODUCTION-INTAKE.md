@@ -80,19 +80,29 @@ Each brand profile owns its identity. Never transfer another brand's palette, ty
 
 The user may represent several brands. Treat the brand as an explicit production parameter, not as a single permanent personal identity.
 
-## 6. MSL Pro initial state
+## 6. Established brand profiles
 
-MSL Pro is the first established editorial brand in this workflow. Its current profile information is in:
+### MSL Pro
+
+MSL Pro's current source of truth is:
 
 `creative-workflow/projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md`
 
-Known direction includes:
-- modern African business and ideas publication;
-- philosophical storytelling that delivers practical business and personal-growth lessons;
-- five documented editorial pillars;
-- known palette direction of obsidian black, gold and white, with exact tokens and fonts still unverified.
+Known direction includes a modern African business and ideas publication, philosophical storytelling that delivers practical business and personal-growth lessons, five documented editorial pillars and a provisional obsidian/gold/white palette. Exact tokens and fonts remain unverified. Do not ask the user to repeat known details.
 
-Use this existing brief as the MSL Pro source of truth until it is migrated into the standard brand-profile directory. Do not ask the user to repeat these known details. Ask only for information missing for the specific production request.
+### MREN Africa
+
+MREN Africa's brand profile is:
+
+`creative-workflow/brands/mren-africa/BRAND-PROFILE.md`
+
+Its marketing project brief is:
+
+`creative-workflow/projects/MREN-AFRICA-MARKETING/PROJECT-BRIEF.md`
+
+The approved communication direction is customer/investor-first. The exact slogan remains **“The market always pays someone. Choose yourself.”** Developers, realtors, creators, agents and property managers are supporting participants, not the central reason MREN exists.
+
+MREN's physical and digital service narrative is OWNER-described. Verify actual operational availability and evidence before publishing specific capability claims. This is a marketing/communication scope only: it does not authorise code, product architecture, feature or technical-roadmap changes. Ask only for information missing for the specific production request.
 
 ## 7. Production stages
 

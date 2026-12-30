@@ -76,3 +76,17 @@ After each meaningful stage, record date, owner, decision, evidence/source, stat
 - Performance objective: exceed the verified useful output of the approximately 20-minute-16-second MSL Pro benchmark without trading away accuracy, creative quality, safety, independent review or OWNER authority.
 - A prompt is not proof of generated media; a draft is not publication; implementation is not verification; and an agent's self-assessment is not independent review.
 - Agents must use precise status vocabulary, preserve specialist ownership and record exact source/version, evidence, limitations and next owner.
+
+
+## MREN Africa — customer-first marketing direction (approved 2026-12-30)
+
+- MREN Africa exists first and foremost for the customer/investor.
+- Preserve the exact slogan: **“The market always pays someone. Choose yourself.”**
+- Approved supporting expression: **“Choose yourself. Choose MREN. If you choose MREN, you choose yourself.”**
+- The customer/investor is the protagonist. Developers, realtors, creators, agents and property managers are supporting participants who help deliver customer value.
+- MREN's physical and digital support narrative is part of the communication direction; verify service availability and product capabilities before making public claims.
+- This is a brand, marketing and communication decision only. It must not change MREN's codebase, product architecture, existing features or technical roadmap.
+- Brand-specific source of truth: `creative-workflow/brands/mren-africa/BRAND-PROFILE.md`.
+- Project source of truth: `creative-workflow/projects/MREN-AFRICA-MARKETING/PROJECT-BRIEF.md`.
+- HOF's reusable customer-first method: `creative-workflow/skills/CUSTOMER-FIRST-MARKETING-COMMUNICATION.md`.
+- External marketing skill benchmark: `creative-workflow/research/MARKETING-SKILL-BENCHMARK.md`.
