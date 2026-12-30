@@ -127,3 +127,13 @@ Select the strongest one or two directions for refinement. Do not finalise typog
 - 2026-12-30 — First pilot defined as one static post, not a carousel.
 - Pending — exact MSL Pro font and colour tokens verification.
 - Pending — ten visual exploration results and selection.
+
+
+## 11. Next editorial stage — first carousel topic selection
+
+- 2026-12-30 — User directed the workflow to proceed to selecting the first post topic for each of the five editorial pillars, with carousel content as the intended format.
+- Added `creative-workflow/projects/MSL-PRO-EDITORIAL/TOPIC-SELECTION-PROMPTS.md`, containing five standalone prompts: one for each pillar.
+- Each prompt generates seven specific topic candidates, evaluates relevance/originality/storytelling/practical value/brand fit, flags research needs and recommends one first topic with a provisional hook.
+- This stage selects topics only. It does not draft slides, approve final copy, or authorise carousel design or publication.
+- The five recommended topics must be compared for overlap and editorial balance, then approved before carousel architecture and slide writing.
+- This is the next stage after the visual exploration; it does not imply that the earlier static-post visual direction has been selected or approved.
