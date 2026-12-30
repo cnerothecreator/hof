@@ -21,6 +21,15 @@
 - Keep approved canon, proposal, open question, superseded decision and verified result distinct.
 - Never claim a document was updated or an output approved without evidence.
 
+## Cross-brand editorial production intake
+
+- User represents multiple brands and wants one reusable HOF production workflow, with a separate saved identity for each brand.
+- When the user requests content for an established brand, load its profile and ask only essential questions that are not already answered by saved context.
+- When a new brand is introduced, conduct a concise conversational intake, progressively gather the relevant brand information, and save an isolated `brands/<BRAND-SLUG>/BRAND-PROFILE.md`.
+- Shared HOF workflow stores reusable creative craft; each brand profile stores its own identity, audience, voice, positioning, content pillars, visual rules, constraints and approvals.
+- MSL Pro is the first established brand. Its current source of truth remains `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md`; do not ask the user to repeat known information.
+- Full operating procedure: `skills/CROSS-BRAND-PRODUCTION-INTAKE.md`.
+
 ## Existing cinematic principles
 - The song interprets and emotionally colours an unfolding story; do not reduce it to literal lyric-by-lyric illustration.
 - Build cause and effect, character objectives, knowledge gaps, dramatic irony, escalation and payoff.
