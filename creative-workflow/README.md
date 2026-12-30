@@ -56,3 +56,9 @@
 ## Creative authority and documentation
 
 The user is the final creative authority. THE CREATIVE coordinates and integrates specialist work. OBSIDIAN maintains durable documentation. Specialist agents provide bounded deliverables and evidence. Preserve prior approved versions and mark superseded decisions rather than silently overwriting them.
+
+## Shared execution standard
+
+- Repository-wide agent instructions: [AGENTS.md](../AGENTS.md).
+- HOF-AE-001 detailed execution, verification and handoff standard: [AI-EXECUTION-AND-EVIDENCE-STANDARD.md](skills/AI-EXECUTION-AND-EVIDENCE-STANDARD.md).
+- All creative specialists follow these standards in addition to their domain responsibilities. The standard measures verified useful progress per session, not speed alone.
