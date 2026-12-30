@@ -146,3 +146,29 @@ Select the strongest one or two directions for refinement. Do not finalise typog
 - For future MSL Pro content requests, THE CREATIVE loads this brief and asks only essential questions specific to the requested deliverable.
 - New brands represented by the user receive separate profiles under `creative-workflow/brands/<BRAND-SLUG>/BRAND-PROFILE.md`; MSL Pro identity must not be transferred to them.
 - Operating standard: `creative-workflow/skills/CROSS-BRAND-PRODUCTION-INTAKE.md`.
+
+
+## 13. Priority selection — Branding and Identity first carousel
+
+**Selected by user — 2026-12-30. Priority topic; do not treat as an unselected candidate.**
+
+- **Working title:** “What You Think You Say vs. What They Actually Hear.”
+- **Pillar:** Branding and Identity.
+- **Editorial territory:** the gap between what a person or business intends to communicate and what the market actually recognises.
+- **Angles to explore:** positioning, trust, consistency, reputation, differentiation, visibility versus value, and the cost of trying to appeal to everyone.
+- **Audience:** Nigerian creators, professionals, founders, SMEs and growing brands.
+- **Stage:** Topic selected. Central thesis and opening hook are the next editorial tasks. Slide copy, caption, final design and publication are not yet approved.
+- **Evidence rule:** No statistics are required by default. Lead with a recognisable insight or business tension. Use statistics only when they add material value and can be verified. Never invent numbers, surveys, case studies or claims.
+
+### Selected visual reference
+
+The user selected the supplied 7-slide cover reference as the only visual exploration they found compelling. Record its art direction as a **priority MSL Pro reference**, not as a universally mandatory carousel template:
+- near-black, subtly textured background;
+- warm cream/off-white typography;
+- restrained rust-red emphasis for one key word or contrast;
+- oversized bold uppercase editorial headline with deliberate line breaks;
+- very large fine-line outlined numeral/graphic cropped by the frame;
+- small masthead, series label, thin rule and restrained footer/progress marker;
+- premium, minimal, high-contrast editorial-publication character.
+
+This is a user-selected visual reference. Exact font, palette tokens, grid and reusable components remain unverified and must be inspected/defined before formalising the MSL Pro design system. Do not assume every future post must use this exact cover treatment.
