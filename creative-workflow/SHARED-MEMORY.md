@@ -1,6 +1,6 @@
 # Creative Workflow — Shared Memory
 
-**Status:** Updated 2026-12-30. Cross-project baseline; update after meaningful decisions and verified production stages.
+**Status:** Updated 2027-01-01. Cross-project baseline; update after meaningful decisions and verified production stages.
 
 ## Authority
 1. User's latest explicit instruction.
@@ -63,6 +63,16 @@ THE CREATIVE coordinates specialists. OBSIDIAN maintains durable memory and veri
 - Do not guess MSL Pro's exact font or HEX values. Verify website CSS, font assets, logo and Figma source first.
 - MSL Pro editorial voice selected by user on 2026-12-30: philosophical storytelling that delivers practical business and personal-growth lessons.
 - First MSL Pro experiment: one static post, not a carousel. Ten visual explorations are documented in `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md`.
+
+## Editorial short-form motion (2027-01-01 — proposed shared extension)
+
+- User requested updated reusable creative workflow in HOF. The new skill records a transferable method for premium editorial artist, lifestyle, event and short-form campaigns at `skills/EDITORIAL-SHORT-FORM-MOTION.md` and preserves source links in `research/EDITORIAL-SHORT-FORM-MOTION-RESEARCH.md`.
+- Prioritise a recognisable human experience and an artist's original perspective, before cinematic effects. Everyday Nigerian creative labour, ordinary sounds and community may communicate artistry; avoid defaulting to clichés or comedy.
+- Direct kinetic type as a physical editorial layer (mask/occlusion, tracking, perspective, parallax, settled readable holds) with exact copy. Verify final lettering on a phone; use controllable post-production for repair and brand marks.
+- Use a supplied portrait as an explicit reference role, not a rule requiring identical pose or wardrobe. Do not store private portraits or confidential campaign facts in public workflow files.
+- Sound-led match cuts connect real environmental textures to original sound design; do not import protected music or claim rights without evidence.
+- Short-form requests may explicitly require under 2,100 characters. Count the actual prompt and respect any stricter project/model constraint; the general and Common Sense limits remain unchanged.
+- Documentation change is not proof that any film, typography render or post has been generated, independently reviewed, approved or released.
 
 ## Update protocol
 After each meaningful stage, record date, owner, decision, evidence/source, status and downstream impact. Keep shared memory cross-project; store detailed project-specific facts in the relevant project brief. Never silently replace approved decisions. Preserve prior versions and append a supersession note when a new user instruction changes earlier canon.

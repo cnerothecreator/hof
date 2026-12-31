@@ -22,6 +22,12 @@
 - Never transfer one brand's identity to another.
 - MSL Pro is the first established brand; its current source of truth is `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md`. Do not ask the user to repeat information already recorded there.
 
+## Editorial short-form motion and artist lifestyle campaigns
+
+- For 15–30 second creator/artist, lifestyle, event and branded editorial films, load [EDITORIAL-SHORT-FORM-MOTION.md](skills/EDITORIAL-SHORT-FORM-MOTION.md) alongside the brand profile and general creative standards.
+- Start with one human message, then define shot/action, editorial camera language, exact motion typography and original sound. Reuse the [source register](research/EDITORIAL-SHORT-FORM-MOTION-RESEARCH.md) instead of repeating broad external searches.
+- If the user asks for a prompt under 2,100 characters, count the copy-ready prompt including spaces and line breaks; preserve stricter project/model limits. Generated visual treatments do not prove exact typography or successful media; inspect results and repair in post when necessary.
+
 ## Core creative principles
 
 - User intent and latest explicit direction are authoritative.
@@ -48,6 +54,8 @@
 - `SHARED-MEMORY.md` — cross-project lessons and durable workflow decisions.
 - `skills/CINEMATIC-MUSIC-STORYTELLING.md` — cinematic directing and music-storytelling method.
 - `skills/EDITORIAL-DESIGN-SYSTEM.md` — reusable cross-brand editorial design method.
+- `skills/EDITORIAL-SHORT-FORM-MOTION.md` — cinematic artist/lifestyle and event campaigns, culturally grounded story, short-form shot direction, kinetic typography and prompt QA.
+- `research/EDITORIAL-SHORT-FORM-MOTION-RESEARCH.md` — retained public research references and adoption boundaries.
 - `research/GITHUB-SKILL-COMPARISON.md` — evaluated cinematic GitHub skill candidates.
 - `research/EDITORIAL-DESIGN-RESEARCH.md` — evaluated editorial and social-design references.
 - `projects/EVERYBODY-GET-PERSON/PROJECT-BRIEF.md` — existing cinematic project.
