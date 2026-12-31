@@ -62,3 +62,10 @@ The user is the final creative authority. THE CREATIVE coordinates and integrate
 - Repository-wide agent instructions: [AGENTS.md](../AGENTS.md).
 - HOF-AE-001 detailed execution, verification and handoff standard: [AI-EXECUTION-AND-EVIDENCE-STANDARD.md](skills/AI-EXECUTION-AND-EVIDENCE-STANDARD.md).
 - All creative specialists follow these standards in addition to their domain responsibilities. The standard measures verified useful progress per session, not speed alone.
+
+
+## Nonfiction publishing extension
+
+- [Research-first book publishing and design skill](skills/BOOK-PUBLISHING-RESEARCH-AND-DESIGN.md).
+- [Book publishing GitHub skills audit](research/BOOK-PUBLISHING-GITHUB-SKILLS.md).
+- [ZEILIA Manifestation project](projects/ZEILIA-MANIFESTATION/PROJECT-BRIEF.md): a scoped four-publication foundation including research, editorial, independent judging and design gates; no manuscript approval implied.

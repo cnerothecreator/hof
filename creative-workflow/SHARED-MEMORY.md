@@ -76,3 +76,11 @@ After each meaningful stage, record date, owner, decision, evidence/source, stat
 - Performance objective: exceed the verified useful output of the approximately 20-minute-16-second MSL Pro benchmark without trading away accuracy, creative quality, safety, independent review or OWNER authority.
 - A prompt is not proof of generated media; a draft is not publication; implementation is not verification; and an agent's self-assessment is not independent review.
 - Agents must use precise status vocabulary, preserve specialist ownership and record exact source/version, evidence, limitations and next owner.
+
+
+## Research-led nonfiction publishing — 2026-12-31
+
+- A reusable nonfiction publishing extension is documented at `skills/BOOK-PUBLISHING-RESEARCH-AND-DESIGN.md`, with the public-safe ZEILIA Manifestation project as its first scoped implementation.
+- Keep actual customer research, private commercial information and unpublished drafts outside public Git. Never invent participant data, market results, references or testimonials. Verify original evidence and distinguish beliefs, hypotheses and established findings.
+- Require audience/market research and owner approval before full drafting; use independent non-author editorial and design review, actual proof/format checks, and separate book release approval. Reflowable EPUB has no invariant page count.
+- Preserve original HOF roles and project isolation; public skill links are research references, not installed dependencies or experimental proof of quality.
