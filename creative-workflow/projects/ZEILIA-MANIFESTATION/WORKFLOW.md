@@ -25,3 +25,7 @@ HOF-AE-001 applies throughout: Orient → Select → Classify authority → Plan
 
 ## Records
 Use project status and handoff templates. Collect actual participant information and commercial evidence only in authorized PRIVATE storage, not this public repository. Maintain versioned decision, source, claim, rights and review records. No approval or result may be invented.
+
+## Cover art sub-workflow
+
+Use [HOF-BC-001 Book Cover Design Studio](../../workflows/BOOK-COVER-DESIGN/WORKFLOW.md) and [art direction skill](../../skills/BOOK-COVER-ART-DIRECTION.md) for cover-specific C0-C8 phases within G6/G7. C0-C3 may run as clearly labelled exploration while G1/G2 remain partial; final cover lock depends on approved book promise, exact metadata and owner-selected direction. No change to editorial, manuscript, commerce or release gates.

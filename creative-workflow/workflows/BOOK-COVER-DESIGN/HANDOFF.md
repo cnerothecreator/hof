@@ -1,0 +1,7 @@
+# HOF-BC-001 workflow handoff
+2027-01-01 | THE CREATIVE / OBSIDIAN duties
+Objective: reusable research-first cover design workflow extending nonfiction G6, safe for all future book projects.
+Base source: HOF zeilia-manifestation-publishing-foundation at 2de562da2b5a8c45dc6a7be089100351e190724b; root and relevant creative/project instructions, prior HOF book publishing skill. New public-safe generic craft and blank templates only; no private book research, unpublished art, buyer data, manuscript or brand assets.
+Scope: skill, cover gate workflow, blank forms, source audit, navigation links. No merge/release/spend, third-party skill installation, generated cover or independent certification in this implementation.
+Acceptance: paths and links resolve, gates clearly connect to G6/G7, research distinguishes observation from inference, owner approvals and rights/privacy checks required; verify exact committed artifacts and branch in execution report. Independent review of exact branch artifact remains a separate task.
+Next owner: THE CREATIVE + EDITOR / MARKET and READER INTELLIGENCE. Activate C0-C3 for selected book from latest private source (if incomplete editorial gate, exploratory only). Handoff includes three candidate directions and source ledger; owner chooses direction before final layout. OBSIDIAN records private deliverables separately; PROOF evaluates actual prototypes when available.

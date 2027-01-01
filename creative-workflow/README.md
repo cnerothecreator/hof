@@ -69,3 +69,13 @@ The user is the final creative authority. THE CREATIVE coordinates and integrate
 - [Research-first book publishing and design skill](skills/BOOK-PUBLISHING-RESEARCH-AND-DESIGN.md).
 - [Book publishing GitHub skills audit](research/BOOK-PUBLISHING-GITHUB-SKILLS.md).
 - [ZEILIA Manifestation project](projects/ZEILIA-MANIFESTATION/PROJECT-BRIEF.md): a scoped four-publication foundation including research, editorial, independent judging and design gates; no manuscript approval implied.
+
+## Official book-cover workflow extension
+
+- [HOF-BC-001 cover art direction](skills/BOOK-COVER-ART-DIRECTION.md)
+- [Book Cover Design Studio: execution gates and roles](workflows/BOOK-COVER-DESIGN/WORKFLOW.md)
+- [Cover brief, comparator, concept, review and export templates](workflows/BOOK-COVER-DESIGN/TEMPLATES.md)
+- [Cover-design GitHub research and source limitations](research/BOOK-COVER-DESIGN-GITHUB-RESEARCH.md)
+- [Cover workflow handoff](workflows/BOOK-COVER-DESIGN/HANDOFF.md)
+
+Use the cover workflow after loading the relevant book and brand. Early design is exploratory; it does not replace editorial or release gates.
