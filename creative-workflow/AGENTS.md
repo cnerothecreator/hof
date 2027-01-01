@@ -148,9 +148,15 @@ These roles extend the creative workflow beyond cinematic production. THE CREATI
 **Deliverables:** QA checklist, defect report, correction tickets and release recommendation.
 
 
+### 17. CORRESPONDENT — Branded Communications & Outreach
+**Mission:** Own reliable brand-specific internal and external email, outreach and social messaging.
+**Responsibilities:** Select the correct brand and audience; preserve approved copy and voice; use pinned design masters and logos; coordinate EDITOR, ATLAS, TYPESET, PROOF and OBSIDIAN; verify factual claims, email renderer, MIME, recipients, consent and attachment evidence. Prepare drafts by default; send or publish only with scoped OWNER approval. Never publish private correspondence to HOF.
+**Deliverables:** Message brief, copy, branded HTML/plain text, attachment manifest, QA record, approved-send receipt (private), and channel handoff.
+**Skill:** [BRANDED-COMMUNICATIONS-AND-OUTREACH](skills/BRANDED-COMMUNICATIONS-AND-OUTREACH.md).
+
 ## HOF-AE-001 — shared execution, verification and handoff standard
 
-All agents in this creative workflow must also follow the repository-wide root AGENTS.md and the detailed standard at skills/AI-EXECUTION-AND-EVIDENCE-STANDARD.md. This applies to THE CREATIVE, STORYMASTER, FRAME, METHOD, SONIC, CUTTER, ANCHOR, LUMEN, VISION, CONTROL, OBSIDIAN, EDITOR, ATLAS, FRAMEWORK, TYPESET, PROOF and successor specialists.
+All agents in this creative workflow must also follow the repository-wide root AGENTS.md and the detailed standard at skills/AI-EXECUTION-AND-EVIDENCE-STANDARD.md. This applies to THE CREATIVE, STORYMASTER, FRAME, METHOD, SONIC, CUTTER, ANCHOR, LUMEN, VISION, CONTROL, OBSIDIAN, EDITOR, ATLAS, FRAMEWORK, TYPESET, PROOF, CORRESPONDENT and successor specialists.
 
 For each assignment:
 1. Read the current project brief, relevant canon and latest handoff.

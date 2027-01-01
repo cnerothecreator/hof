@@ -1,0 +1,83 @@
+{
+  "internal_email": {
+    "brand": "BAOBAB",
+    "masthead": "MSL PRO · TEAM BRIEF",
+    "headline": "Product progress and next steps",
+    "subtitle": "Internal update · Powered by MSL Pro",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Hello team,"
+      },
+      {
+        "type": "heading",
+        "text": "STRATEGIC DIRECTION"
+      },
+      {
+        "type": "paragraph",
+        "text": "Our focus is on developing a sustainable product that delivers measurable value."
+      },
+      {
+        "type": "heading",
+        "text": "CURRENT PROGRESS"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Core workflows have progressed.",
+          "Final verification remains outstanding."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "NEXT STEPS"
+      },
+      {
+        "type": "paragraph",
+        "text": "We will confirm release timing after review. Please share relevant feedback."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kind regards,\nThe leadership team"
+      }
+    ]
+  },
+  "external_email": {
+    "brand": "MSL-PRO",
+    "masthead": "MSL PRO · PARTNERSHIPS",
+    "headline": "Explore a commercial infrastructure partnership",
+    "subtitle": "A discussion about business infrastructure",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Hello team,"
+      },
+      {
+        "type": "paragraph",
+        "text": "We would welcome a conversation about where stronger revenue infrastructure could support your business objectives."
+      },
+      {
+        "type": "paragraph",
+        "text": "Would you be open to an introductory discussion to assess the fit?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kind regards,\nMSL Pro"
+      }
+    ]
+  },
+  "social_post_samples": [
+    {
+      "brand": "BAOBAB",
+      "headline": "BUILD. OWN. EARN.",
+      "caption": "Discover the BAOBAB vision: build, own and commercialise value. Powered by MSL Pro.",
+      "status": "Synthetic copy only; qualify availability and obtain publication approval."
+    },
+    {
+      "brand": "MSL-PRO",
+      "headline": "OWN IT.",
+      "caption": "Build infrastructure around business outcomes, not disconnected tools.",
+      "status": "Synthetic copy only; obtain visual and publication approval."
+    }
+  ]
+}
