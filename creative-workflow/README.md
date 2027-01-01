@@ -41,6 +41,10 @@
 - Keep project-specific visual rules separate.
 - Public GitHub skills are research inputs, not automatically adopted authority. Check provenance and licence and independently express adopted principles.
 
+## Branded communications and outreach
+
+Activate CORRESPONDENT for internal email, external outreach or posts. Load the [project activation brief](projects/BRANDED-COMMUNICATIONS/PROJECT-BRIEF.md), [communications skill](skills/BRANDED-COMMUNICATIONS-AND-OUTREACH.md) and selected [BAOBAB](brands/BAOBAB/BRAND-PROFILE.md) or [MSL Pro](brands/MSL-PRO/BRAND-PROFILE.md) brand profile. Do not freely redesign approved email masters, send without scoped approval or commit private messages. The BAOBAB master is reference-derived; the MSL Pro candidate needs first-use visual approval.
+
 ## Directory
 
 - `AGENTS.md` — agent mandates, responsibilities and handoffs.
