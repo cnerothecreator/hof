@@ -50,6 +50,8 @@
 - `skills/EDITORIAL-DESIGN-SYSTEM.md` — reusable cross-brand editorial design method.
 - `research/GITHUB-SKILL-COMPARISON.md` — evaluated cinematic GitHub skill candidates.
 - `research/EDITORIAL-DESIGN-RESEARCH.md` — evaluated editorial and social-design references.
+- `skills/VALUE-FIRST-ENTERPRISE-AI-ENABLEMENT.md` — reusable value-first AI literacy, enterprise discovery, and optional implementation workflow.
+- `research/ENTERPRISE-AI-ENABLEMENT-BENCHMARKS.md` — public evidence and comparable education/enablement models.
 - `projects/EVERYBODY-GET-PERSON/PROJECT-BRIEF.md` — existing cinematic project.
 - `projects/MSL-PRO-EDITORIAL/PROJECT-BRIEF.md` — MSL Pro editorial brand direction and first design experiment.
 
